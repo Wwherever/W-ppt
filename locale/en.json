@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-W-ppt",
+    "description": "A scenario-first PPT coach built from the 77 lessons of 感觉鹿PPT. It diagnoses the page task, pain point, style, assets and hard constraints, then explains why a technique fits or does not fit. When information is insufficient or contradictory it asks questions instead of picking a random effect. Tool arguments and returned recipes are in Chinese only: translate the request into Chinese keywords before calling recommend/plan. It returns guidance only and does not create or modify slides."
+  }
+}
